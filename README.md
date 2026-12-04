@@ -1,2 +1,2 @@
-# Data_Projects_TripleTen
+# Superstore performance analysis
 Examples of business intelligence analysis projects 
